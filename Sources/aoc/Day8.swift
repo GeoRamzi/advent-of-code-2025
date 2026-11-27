@@ -2,7 +2,7 @@ import ArgumentParser
 import Foundation
 
 
-struct Day8Old: ParsableCommand {
+struct Day8: ParsableCommand {
     static let configuration = CommandConfiguration(
         commandName: "day8",
         abstract: "Run the Day 8 Advent of Code challenge."
